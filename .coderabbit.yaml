@@ -7,3 +7,5 @@ reviews:
     enabled: true
   path_filters:
     - '!synthetic-fixture-unused/**'
+
+# Post-release approval verification.
