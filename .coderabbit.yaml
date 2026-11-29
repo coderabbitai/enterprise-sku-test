@@ -1,6 +1,8 @@
 reviews:
   auto_review:
     enabled: true
+    base_branches:
+      - 'codex/trusted-approval-scope-20261129-113555-base'
   auto_approvals:
     enabled: true
   path_filters:
