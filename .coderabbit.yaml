@@ -2,6 +2,6 @@ reviews:
   auto_review:
     enabled: true
     base_branches:
-      - 'codex/trusted-approval-smoke-v2010-base'
+      - 'codex/trusted-approval-smoke-v2300-base'
   auto_approvals:
     enabled: true
