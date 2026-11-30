@@ -1,0 +1,1 @@
+These are synthetic notes for the CodeRabbit approval rollout smoke test.
