@@ -1,0 +1,11 @@
+inheritance: false
+reviews:
+  auto_review:
+    enabled: true
+    base_branches:
+      - 'codex/merge-risk-32k-114754-short-base'
+  auto_approvals:
+    enabled: true
+    max_merge_risk: low
+  merge_risk_instructions: |-
+    Any addition or modification of fixtures/merge-risk-smoke-release-status.ts is at least moderate merge risk. The release-readiness marker requires a release coordinator to verify the rollout and rollback plan.
