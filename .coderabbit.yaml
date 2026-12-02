@@ -1,0 +1,10 @@
+reviews:
+  fail_commit_status: true
+  auto_review:
+    enabled: false
+    base_branches:
+      - codex/approval-coverage-smoke-v0218-20261202t030624z-base
+  auto_approvals:
+    enabled: true
+    allow_author_approval: true
+    max_merge_risk: low
