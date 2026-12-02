@@ -1,1 +1,1 @@
-Synthetic rollout verification notes. No application behavior changes.
+Synthetic CodeRabbit approval smoke 20261202T201047Z.
