@@ -1,0 +1,1 @@
+Synthetic rollout verification notes. No application behavior changes.
