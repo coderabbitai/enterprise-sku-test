@@ -1,0 +1,10 @@
+reviews:
+  fail_commit_status: true
+  auto_review:
+    enabled: true
+    base_branches:
+      - codex/owned-approval-smoke-70651-20261207t073024z-base
+  auto_approvals:
+    enabled: true
+    allow_author_approval: true
+    max_merge_risk: low
