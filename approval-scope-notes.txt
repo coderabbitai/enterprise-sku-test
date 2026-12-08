@@ -1,0 +1,1 @@
+Synthetic approval rollout fixture for v202612080505.
