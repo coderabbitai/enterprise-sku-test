@@ -1,0 +1,2 @@
+This documentation-only change is a disposable approval rollout smoke test.
+It does not change runtime behavior or deployment configuration.
