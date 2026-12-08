@@ -1,0 +1,2 @@
+Owned GitHub review approval smoke for v202612080558.
+This fixture contains synthetic release notes only.
