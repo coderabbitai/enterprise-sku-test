@@ -1,0 +1,2 @@
+CodeRabbit production approval smoke fixture.
+Release v202612080424.
