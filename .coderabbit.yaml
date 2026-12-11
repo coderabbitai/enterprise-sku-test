@@ -1,0 +1,6 @@
+inheritance: false
+reviews:
+  auto_approvals:
+    enabled: true
+  auto_review:
+    enabled: false
